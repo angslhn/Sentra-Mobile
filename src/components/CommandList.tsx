@@ -97,7 +97,7 @@ export const CommandList = ({ commands, limit = 10 }: CommandListProps): ReactEl
     <View style={styles.wrapper}>
       <ScrollView
         style={[styles.scroll, visibleHeight !== null && { maxHeight: visibleHeight }]}
-        contentContainerStyle={styles.list}
+        contentContainerStyle={[styles.list, styles.scrollList]}
         nestedScrollEnabled
         showsVerticalScrollIndicator
         persistentScrollbar
@@ -120,6 +120,10 @@ const styles = StyleSheet.create({
   },
   list: {
     gap: 0,
+  },
+  // Sisakan ruang agar teks waktu di kanan tidak tertutup scrollbar vertikal.
+  scrollList: {
+    paddingRight: 3,
   },
   item: {
     paddingVertical: 10,
