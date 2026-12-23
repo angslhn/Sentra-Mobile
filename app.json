@@ -1,20 +1,25 @@
 {
   "expo": {
-    "name": "sentra-mobile",
+    "name": "Sentra",
     "slug": "sentra-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "sentramobile",
-    "userInterfaceStyle": "automatic",
+    "scheme": "sentra",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#070d18",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "supportsTablet": false,
+      "bundleIdentifier": "id.sentra.mobile",
+      "icon": "./assets/images/icon.png"
     },
     "android": {
+      "package": "id.sentra.mobile",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundColor": "#070d18",
         "backgroundImage": "./assets/images/android-icon-background.png",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
@@ -28,9 +33,19 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#070d18",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 180
+        }
+      ],
+      "expo-secure-store",
+      "expo-background-task",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#38bdf8",
+          "defaultChannel": "sentra-alerts"
         }
       ]
     ],
