@@ -8,6 +8,7 @@ Target penggunaan saat ini adalah demo UAS di perangkat Android 14; aplikasi tid
 
 - Masuk dan daftar akun yang sama dengan dashboard web `sentra-web` (token disimpan di SecureStore, profil di-cache di perangkat).
 - Beranda: ringkasan jumlah perangkat online/offline, zona, daftar perangkat, dan banner peringatan aktif.
+- Asisten: percakapan teks dengan agen AI untuk menanyakan kondisi perangkat dan mengusulkan perintah aktuator, dilengkapi riwayat percakapan serta konfirmasi eksplisit sebelum perintah dikirim.
 - Detail perangkat: status koneksi, nilai channel terbaru, grafik sparkline telemetri, kontrol aktuator, dan riwayat perintah.
   - Sakelar relay (`relay.set`) untuk channel relay/aktuator.
   - Tombol tekan (`button.press`) untuk channel button/event.
@@ -83,6 +84,7 @@ Notifikasi lokal memakai channel Android:
 ### Batasan yang perlu diketahui
 
 - **Remote push** (notifikasi yang dikirim server saat aplikasi tertutup sepenuhnya) tidak tersedia di Expo Go Android sejak SDK 53. Untuk itu diperlukan development build dan endpoint pendaftaran token push di backend; `sentra-api` saat ini belum menyediakan endpoint tersebut. Karena itu aplikasi ini memakai notifikasi lokal yang dipicu polling foreground dan tugas latar belakang WorkManager.
+- Fitur **Asisten** membutuhkan layanan AI beserta kunci NVIDIA yang dikonfigurasi di `sentra-api`; tanpa itu server membalas status 503 dan pesan error ditampilkan di layar Asisten.
 - Interval WorkManager bersifat minimum dan tidak tepat waktu; Android dapat menunda eksekusi untuk menghemat baterai. Untuk demo di kelas, tunjukkan notifikasi melalui uji lokal atau saat aplikasi terbuka.
 - Di Expo Go, notifikasi lokal tetap dapat digunakan. Beberapa perilaku channel/suara dapat berbeda di development build.
 - Status online/offline dan data sensor bergantung pada koneksi perangkat ke backend; aplikasi tidak terhubung langsung ke perangkat.
@@ -94,7 +96,7 @@ src/
   app/                  Rute Expo Router
     _layout.tsx         Tema gelap, provider sesi & peringatan, splash
     (auth)/             Masuk, daftar, pengaturan server
-    (tabs)/             Beranda, Peringatan, Pengaturan
+    (tabs)/             Beranda, Asisten, Peringatan, Pengaturan
     device/[deviceId].tsx  Detail perangkat & kontrol
     +not-found.tsx
   components/           Komponen tampilan (DeviceCard, ChannelTile, dsb.)

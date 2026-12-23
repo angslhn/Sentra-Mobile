@@ -9,6 +9,7 @@ Format mengikuti Keep a Changelog dan versi mengikuti Semantic Versioning.
 - Aplikasi Android Sentra berbasis React Native + Expo SDK 58 + Expo Router + TypeScript.
 - Alur autentikasi: masuk, daftar akun dengan kode recovery sekali tampil dan tombol salin, pemulihan sesi dari SecureStore, verifikasi `/auth/me` di latar, serta penanganan 401 yang mengakhiri sesi.
 - Layar beranda dengan ringkasan statistik perangkat/zona, daftar perangkat, banner peringatan aktif, dan polling 10 detik.
+- Tab Asisten di antara Beranda dan Peringatan: percakapan teks dengan agen AI, riwayat percakapan (pilih, hapus satu, hapus semua), indikator asisten berpikir, serta kartu aksi usulan dengan konfirmasi/batal sebelum perintah aktuator dikirim.
 - Layar detail perangkat dengan channel, sparkline telemetri, kontrol `relay.set`, `button.press`, `status.set`, konfirmasi `alarm.reset`, dan daftar perintah terakhir.
 - Pusat Peringatan: izin notifikasi, peringatan aktif, riwayat maksimal 60 entri, hapus riwayat nonaktif, periksa manual, serta uji notifikasi kebakaran dan gempa.
 - Deteksi peringatan kebakaran (`status_api`, suhu >= 50 °C dengan data segar) dan gempa (`status_gempa` segar 30 detik mengikuti backend, fallback event `getaran_gempa`).

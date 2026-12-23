@@ -43,6 +43,7 @@ const makeTabIcon = (
 }
 
 const HomeIcon = makeTabIcon('home', 'home-outline')
+const AssistantIcon = makeTabIcon('chatbubble-ellipses', 'chatbubble-ellipses-outline')
 const AlertsIcon = makeTabIcon('notifications', 'notifications-outline')
 const SettingsIcon = makeTabIcon('settings', 'settings-outline')
 
@@ -85,6 +86,14 @@ const TabsLayout = (): ReactElement => {
       }}
     >
       <Tabs.Screen name="index" options={{ title: 'Beranda', tabBarIcon: HomeIcon }} />
+      <Tabs.Screen
+        name="assistant"
+        options={{
+          title: 'Asisten',
+          tabBarIcon: AssistantIcon,
+          tabBarAccessibilityLabel: 'Asisten',
+        }}
+      />
       <Tabs.Screen
         name="alerts"
         options={{
