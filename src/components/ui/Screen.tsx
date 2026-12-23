@@ -43,6 +43,7 @@ export const Screen = ({
           style={styles.flex}
           contentContainerStyle={[styles.content, contentStyle]}
           keyboardShouldPersistTaps="handled"
+          nestedScrollEnabled
           showsVerticalScrollIndicator={false}
           refreshControl={
             onRefresh === undefined ? undefined : (

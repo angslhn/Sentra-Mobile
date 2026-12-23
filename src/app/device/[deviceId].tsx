@@ -378,7 +378,7 @@ const DeviceDetailScreen = (): ReactElement => {
         description={`${pendingCommands} perintah menunggu konfirmasi perangkat.`}
         actions={<Badge tone={pendingCommands > 0 ? 'warning' : 'neutral'}>{commands.length} total</Badge>}
       >
-        <CommandList commands={commands} limit={12} />
+        <CommandList commands={commands} limit={10} />
       </SectionCard>
 
       <ConfirmDialog
