@@ -94,6 +94,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.screenPadding,
     paddingTop: 8,
     paddingBottom: 32,
+    gap: 16,
   },
   staticContent: {
     flex: 1,
@@ -103,6 +104,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.screenPadding,
     paddingTop: 8,
     paddingBottom: 16,
+    gap: 16,
   },
   blob: {
     position: 'absolute',

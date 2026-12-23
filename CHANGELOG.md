@@ -23,6 +23,9 @@ Format mengikuti Keep a Changelog dan versi mengikuti Semantic Versioning.
 - Lokasi proyek dipindahkan ke workspace `App/Sentra`; backend `sentra-api` dan web `sentra-web` menjadi repo terpisah.
 - Script `android` dan `ios` di `package.json` disesuaikan menjadi `expo run:android` dan `expo run:ios` mengikuti hasil `expo prebuild` untuk kebutuhan build native lokal.
 
+### Diperbaiki
+- Jarak antarelemen pada wadah layar ditambahkan sehingga kartu, banner, header bagian, dan tombol tidak lagi saling menempel di Beranda, Peringatan, Pengaturan, serta detail perangkat.
+
 ### Dihapus
 - File template Expo/React Native yang tidak relevan (contoh layar bawaan, komponen tab web template, hook tema template, `global.css`, dan script `reset-project.js`).
 
