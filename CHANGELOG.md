@@ -27,6 +27,7 @@ Format mengikuti Keep a Changelog dan versi mengikuti Semantic Versioning.
 - Jarak antarelemen pada wadah layar ditambahkan sehingga kartu, banner, header bagian, dan tombol tidak lagi saling menempel di Beranda, Peringatan, Pengaturan, serta detail perangkat.
 - Daftar "Perintah terakhir" di detail perangkat kini menampilkan 10 baris lalu menggulir sisanya di dalam kartu agar halaman tidak memanjang.
 - Teks waktu relatif pada daftar perintah tidak lagi tertutup scrollbar vertikal berkat padding kanan 3 px.
+- Label kondisi peringatan di Pengaturan, Pusat Peringatan, dan pesan uji notifikasi kini memakai sebutan umum `status` alih-alih nama channel mentah `status_api`/`status_gempa`.
 
 ### Dihapus
 - File template Expo/React Native yang tidak relevan (contoh layar bawaan, komponen tab web template, hook tema template, `global.css`, dan script `reset-project.js`).

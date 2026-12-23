@@ -171,7 +171,7 @@ const SettingsScreen = (): ReactElement => {
       >
         <SettingsRow
           title="Peringatan kebakaran"
-          description="Notifikasi saat status_api bernilai bahaya atau suhu sensor mencapai 50 °C."
+          description="Notifikasi saat status bernilai bahaya atau suhu sensor mencapai 50 °C."
           right={
             <ToggleSwitch
               value={settings.fireEnabled}
@@ -183,7 +183,7 @@ const SettingsScreen = (): ReactElement => {
         />
         <SettingsRow
           title="Peringatan gempa"
-          description="Notifikasi saat status_gempa bernilai getar dalam 30 detik terakhir."
+          description="Notifikasi saat status bernilai getar dalam 30 detik terakhir."
           right={
             <ToggleSwitch
               value={settings.earthquakeEnabled}

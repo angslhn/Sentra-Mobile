@@ -156,8 +156,8 @@ export const createTestAlert = async (
         : 'Uji: Getaran gempa terdeteksi',
     body:
       kind === 'fire'
-        ? 'Simulasi peringatan kebakaran Sentra. Pada perangkat nyata, notifikasi ini muncul saat channel status_api bernilai bahaya atau suhu melewati 50 °C.'
-        : 'Simulasi peringatan gempa Sentra. Pada perangkat nyata, notifikasi ini muncul saat channel status_gempa bernilai getar atau event getaran_gempa aktif.',
+        ? 'Simulasi peringatan kebakaran Sentra. Pada perangkat nyata, notifikasi ini muncul saat status bernilai bahaya atau suhu melewati 50 °C.'
+        : 'Simulasi peringatan gempa Sentra. Pada perangkat nyata, notifikasi ini muncul saat status bernilai getar atau event getaran_gempa aktif.',
     deviceId: 'simulasi',
     deviceName: 'Perangkat Simulasi',
     channel: null,

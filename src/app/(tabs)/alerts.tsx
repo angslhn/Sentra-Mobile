@@ -297,7 +297,7 @@ const AlertsScreen = (): ReactElement => {
       <SectionCard title="Pemantauan" description="Ringkasan preferensi notifikasi yang aktif saat ini.">
         <SettingsRow
           title="Peringatan kebakaran"
-          description="status_api bernilai bahaya atau suhu mencapai 50 °C"
+          description="status bernilai bahaya atau suhu mencapai 50 °C"
           right={
             <Badge tone={settings.fireEnabled ? 'success' : 'neutral'}>
               {settings.fireEnabled ? 'Aktif' : 'Nonaktif'}
@@ -306,7 +306,7 @@ const AlertsScreen = (): ReactElement => {
         />
         <SettingsRow
           title="Peringatan gempa"
-          description="status_gempa bernilai getar dalam 30 detik terakhir"
+          description="status bernilai getar dalam 30 detik terakhir"
           right={
             <Badge tone={settings.earthquakeEnabled ? 'success' : 'neutral'}>
               {settings.earthquakeEnabled ? 'Aktif' : 'Nonaktif'}
